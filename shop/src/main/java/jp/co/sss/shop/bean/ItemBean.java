@@ -1,16 +1,16 @@
-package jp.co.sss.shop.bean; 
+package jp.co.sss.shop.bean;
  
-import java.io.Serializable; 
+import java.io.Serializable;
  
 public class ItemBean implements Serializable { 
-     private Integer id; 
+     private Integer id;ß
      private String name; 
      private Integer price; 
  
      public ItemBean() { 
      } 
      public Integer getId() { 
-         return id; 
+         return id;
      } 
      public void setId(Integer id) { 
          this.id = id; 
